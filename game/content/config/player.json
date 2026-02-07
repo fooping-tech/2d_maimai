@@ -1,0 +1,21 @@
+{
+  "max_hp": 120,
+  "move_speed": 260,
+  "lane_speed": 220,
+  "dash_speed": 560,
+  "dash_time": 0.18,
+  "dash_cooldown": 0.8,
+  "attack_damage": 18,
+  "attack_cooldown": 0.38,
+  "attack_active_time": 0.16,
+  "attack_range_x": 140,
+  "attack_range_y": 64,
+  "invuln_after_hit": 0.55,
+  "evolution_required": 10,
+  "evolution_duration": 12.0,
+  "evolution_multipliers": {
+    "damage": 2.5,
+    "speed": 1.25,
+    "poise": 1.5
+  }
+}

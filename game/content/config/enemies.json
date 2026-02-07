@@ -1,0 +1,35 @@
+{
+  "noise_spark": {
+    "hp": 30,
+    "move_speed": 190,
+    "contact_damage": 9,
+    "contact_cooldown": 0.9,
+    "drop_chance": 0.9,
+    "score": 100,
+    "knockback": 170
+  },
+  "trace_worm": {
+    "hp": 48,
+    "move_speed": 145,
+    "contact_damage": 12,
+    "contact_cooldown": 1.0,
+    "drop_chance": 0.95,
+    "score": 140,
+    "knockback": 150,
+    "lunge_speed": 300,
+    "lunge_time": 0.38,
+    "lunge_interval": 2.2
+  },
+  "spike_blob": {
+    "hp": 86,
+    "move_speed": 95,
+    "contact_damage": 16,
+    "contact_cooldown": 1.25,
+    "drop_chance": 1.0,
+    "score": 220,
+    "knockback": 120,
+    "charge_speed": 240,
+    "charge_time": 0.28,
+    "charge_interval": 3.0
+  }
+}

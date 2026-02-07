@@ -1,0 +1,58 @@
+{
+  "enabled_pool": [
+    "electrolytic_capacitor_blue",
+    "battery_9v",
+    "transistor_to220",
+    "resistor_axial",
+    "relay_blue"
+  ],
+  "weights": {
+    "electrolytic_capacitor_blue": 42,
+    "battery_9v": 14,
+    "transistor_to220": 18,
+    "resistor_axial": 16,
+    "relay_blue": 10
+  },
+  "definitions": {
+    "electrolytic_capacitor_blue": {
+      "evo_charge": 3,
+      "heal": 5,
+      "buffs": {}
+    },
+    "battery_9v": {
+      "evo_charge": 5,
+      "heal": 0,
+      "buffs": {}
+    },
+    "transistor_to220": {
+      "evo_charge": 0,
+      "heal": 0,
+      "buffs": {
+        "damage_mul": {
+          "value": 1.2,
+          "duration": 8.0
+        }
+      }
+    },
+    "resistor_axial": {
+      "evo_charge": 1,
+      "heal": 0,
+      "buffs": {
+        "damage_reduction": {
+          "value": 0.2,
+          "duration": 6.0
+        }
+      }
+    },
+    "relay_blue": {
+      "evo_charge": 1,
+      "heal": 0,
+      "buffs": {
+        "pickup_radius_mul": {
+          "value": 1.4,
+          "duration": 10.0
+        }
+      }
+    }
+  }
+}

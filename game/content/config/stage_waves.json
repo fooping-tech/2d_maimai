@@ -1,0 +1,15 @@
+{
+  "stage_name": "pcb_line_01",
+  "spawn_ahead": 860,
+  "waves": [
+    {"trigger_x": 420, "enemies": [{"type": "noise_spark", "count": 3}]},
+    {"trigger_x": 820, "enemies": [{"type": "trace_worm", "count": 2}, {"type": "noise_spark", "count": 2}]},
+    {"trigger_x": 1320, "enemies": [{"type": "spike_blob", "count": 1}, {"type": "noise_spark", "count": 3}]},
+    {"trigger_x": 1860, "enemies": [{"type": "trace_worm", "count": 3}]},
+    {"trigger_x": 2420, "enemies": [{"type": "spike_blob", "count": 2}, {"type": "noise_spark", "count": 2}]},
+    {"trigger_x": 3040, "enemies": [{"type": "trace_worm", "count": 3}, {"type": "noise_spark", "count": 3}]},
+    {"trigger_x": 3680, "enemies": [{"type": "spike_blob", "count": 2}, {"type": "trace_worm", "count": 2}]},
+    {"trigger_x": 4320, "enemies": [{"type": "noise_spark", "count": 5}]},
+    {"trigger_x": 4920, "enemies": [{"type": "trace_worm", "count": 2}, {"type": "spike_blob", "count": 2}]}
+  ]
+}
